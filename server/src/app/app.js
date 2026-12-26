@@ -5,8 +5,10 @@ import cookie from "cookie-parser"
 
 
 const app = express()
+
 app.use(express.json())
 app.use(cookie())
+
 app.use("/api/auth",authRouter)
 app.use("/api/product/",productRouter)
 
